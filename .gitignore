@@ -1,0 +1,20 @@
+# Only the entries un-ignored below belong to the public profile.
+# Everything else at the repo root (applications, scans, drafts) stays on this machine.
+# To publish a new root entry, add a "!/<name>" line here.
+/*
+!/.gitignore
+!/CNAME
+!/README.md
+!/index.html
+!/assets/
+!/ai-vietnam-cert/
+!/iao/
+!/404.html
+!/cloudflare/
+!/sitemap.xml
+!/robots.txt
+!/llms.txt
+
+# OS junk
+.DS_Store
+Thumbs.db

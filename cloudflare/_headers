@@ -1,0 +1,8 @@
+# Workers static assets send `Cache-Control: public, max-age=0, must-revalidate` by default, which makes
+# the browser revalidate every image/PDF on every load. GitHub Pages sent max-age=600 — keep that for
+# images and PDFs. HTML and the 404 page stay on the default so a new deploy is visible at once.
+/assets/*
+  Cache-Control: public, max-age=600
+
+/ai-vietnam-cert/*
+  Cache-Control: public, max-age=600

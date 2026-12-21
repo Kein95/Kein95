@@ -1,0 +1,12 @@
+// http://luonvuituoi.work and www.luonvuituoi.work → https://luonvuituoi.work (301).
+// Workers routes do not redirect by default; GitHub Pages used to do it for this site.
+{
+  "name": "luonvuituoi-canonical-redirect",
+  "main": "./redirect.js",
+  "compatibility_date": "2025-07-01",
+  "workers_dev": false,
+  "routes": [
+    { "pattern": "http://luonvuituoi.work/*", "zone_name": "luonvuituoi.work" },
+    { "pattern": "www.luonvuituoi.work/*", "zone_name": "luonvuituoi.work" }
+  ]
+}

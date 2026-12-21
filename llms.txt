@@ -1,0 +1,19 @@
+# Kien Ho Trung (Ho Trung Kien)
+
+> Independent researcher & vibe coder in Hanoi, Vietnam. Four first-author papers — 3 accepted at RIVF 2026 (HORSE-RM, AIODT, VAR) and 1 published at MAPR 2026 (LVT-EG, DOI 10.1109/MAPR72750.2026.11685754). Builds config-driven toolkits: certificate portal (LUONVUITUOI-CERT), honor roll (LUONVUITUOI-HONOR ROLL), LPR research gateway (LUONVUITUOI-LPR-DATAHUB). Official landing: https://luonvuituoi.work
+
+## Papers
+- [HORSE-RM: Recognition-First License Plate Recognition under Degradation for Smart-City Traffic](https://github.com/Kein95/horse-rm): RIVF 2026, first author. Trained from scratch, no external data.
+- [AIODT: Assisted Interactive Operator-in-the-Loop Discovery Toolkit for Vietnamese Urban Video Retrieval](https://github.com/Kein95/aiodt): RIVF 2026, first author. Human-in-the-loop console for AI Challenge HCMC 2026.
+- [VAR: Testing Agent Invariance in Third-Party AI Assessment for Smart Cities](https://github.com/Kein95/var): RIVF 2026, first author. Frozen scorer, coding manual, cross-vendor LLM judge logs.
+- [LVT-EG: Edge-Guided License Plate Recognition via Learned Visual Tactility](https://doi.org/10.1109/MAPR72750.2026.11685754): MAPR 2026, first author, pp. 97-102.
+
+## Projects
+- [LUONVUITUOI-CERT](https://github.com/Kein95/luonvuituoi-cert): config-driven certificate portal toolkit — PDF template + student list → public lookup, admin panel, QR verification. 460+ tests.
+- [LUONVUITUOI-HONOR ROLL](https://github.com/Kein95/luonvuituoi-honor-roll): config-driven student honor-roll toolkit — award gallery, search, Hall of Fame, secured admin.
+- [LUONVUITUOI-LPR-DATAHUB](https://github.com/Kein95/luonvuituoi-lpr-datahub): one gateway for LPR research — 16+ datasets across 10+ countries, unified metadata.
+
+## Contact
+- Email: htkien95@gmail.com (mailto:htkien95@gmail.com)
+- Work email: htkien95@luonvuituoi.work (mailto:htkien95@luonvuituoi.work)
+- GitHub: https://github.com/Kein95

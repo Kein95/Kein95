@@ -1,0 +1,15 @@
+// Landing https://luonvuituoi.work/ — static assets served from Cloudflare's edge.
+// Deploy: bash cloudflare/deploy.sh (builds ./cloudflare/.site from the committed tree first).
+{
+  "name": "luonvuituoi-landing",
+  "compatibility_date": "2025-07-01",
+  // Normal traffic never runs code: only this https route reaches the assets.
+  "workers_dev": false,
+  "routes": [
+    { "pattern": "https://luonvuituoi.work/*", "zone_name": "luonvuituoi.work" }
+  ],
+  "assets": {
+    "directory": "./.site",
+    "not_found_handling": "404-page"
+  }
+}
